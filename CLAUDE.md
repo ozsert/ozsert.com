@@ -19,7 +19,7 @@ Pure static site on GitHub Pages: no framework, no bundler.
 | Topic | Decision |
 |---|---|
 | Languages | EN default + TR; dark theme by default. All copy lives in the specs as `### key` blocks. |
-| Pages | Every model has its own full site: `/models/<id>/` (homepage), `/models/<id>/talks/`, `/models/<id>/projects/<slug>/` (7). Root `/`, `/talks/`, `/projects/<slug>/` = generated copy of the pinned model. Plus `/models/` timeline, `404.html`. |
+| Pages | Every model has its own full site: `/models/<id>/` (homepage), `/models/<id>/talks/`, `/models/<id>/projects/<slug>/` (8). Root `/`, `/talks/`, `/projects/<slug>/` = generated copy of the pinned model. Plus `/models/` timeline, `404.html`. |
 | Built by models | Homepage, talks page and project pages. Built by Claude, outside the experiment: `/models/`, 404, shared code. |
 | Style | Field Notebook; Istanbul accent palette (6 colours, each with its own hero scene); signal motif. |
 | Identity | No job title or employer in the hero: startups → largest enterprises. Deka Tech only in Experience/Now; clients never named. Yolda is a founder's journey: no exit or acquisition. |
@@ -141,7 +141,8 @@ Loop per page: build → check the log and scroll through the page → report to
   no further input will be given."
 - No human edits to model output. Only approved pages are released.
 - `spec-v1` is frozen: spec, prompts and the shared code models build on don't change; a material change means
-  `spec-v2`, compared only within one version. Text-only edits (Process 1) are always fine.
+  `spec-v2`, compared only within one version. Text-only edits (Process 1) are always fine. A new project is
+  content, not a rule: `spec-v1.1` = `spec-v1` + AI Software Factory; build that page with `SPEC_REF=spec-v1.1`.
 - Isolation is by folder + log check (no sandbox: it blocked normal in-folder work and headless Chrome).
 
 **Repository:**
@@ -177,14 +178,18 @@ Content is anonymized: no client, person, brand, host or real module names, no f
 - **Mailbox RAG Agent:** working POC on a small test mailbox; production (local embeddings, ~10 TB) is a plan.
 - **Sam AI · Habit Coach:** live on the App Store. "Four laws of habit formation" framing approved by Murad;
   store marketing stats not used.
+- **AI Software Factory:** Murad's agentic setup for his own startup product (left unnamed: "a real product"
+  that reads architectural drawings and checks them against the building code). Roles spec, issue, build,
+  review, ci, qa, coordinator, owner; a GitHub board; CI as the only gate. The qa role is planned (P7) but told
+  as part of the flow, as Murad asked. No metrics.
 - **Player Support Agent:** proof of concept (status per Murad), told from the product vision. No invented metrics;
   third-party benchmarks are not presented as results.
 
-## 11. Status (2026-11-23)
+## 11. Status (2026-12-03)
 
-| Model | Homepage | Talks | Project pages (7) |
+| Model | Homepage | Talks | Project pages (8) |
 |---|---|---|---|
-| Opus 5.5 (pinned at `/`) | ✓ | ✓ | ✓ all 7 |
+| Opus 5.5 (pinned at `/`) | ✓ | ✓ | ✓ all 8 (AI Software Factory from `spec-v1.1`) |
 | Sonnet 5.5 | ✓ | ✓ | – |
 | Opus 5 | ✓ | ✓ | – |
 | Sonnet 5 | ✓ | ✓ | – |
@@ -198,7 +203,8 @@ cut-offs; README and this file up to date.
 
 **Not done (next):**
 1. Opus 4.7: homepage + talks.
-2. Project pages, one at a time: Opus 5 → Sonnet 5.5 → Sonnet 5 → Opus 4.8 → Opus 4.7.
+2. Project pages, one at a time: Opus 5 → Sonnet 5.5 → Sonnet 5 → Opus 4.8 → Opus 4.7 (AI Software Factory
+   from `spec-v1.1`, the others from `spec-v1`). Opus 4.8 and Sonnet 5 hard-coded 7 rows on their homepages.
 3. Later (discussed): a deterministic QA script (not an agent, never fixes pages) giving a scorecard per page.
 4. Maybe later: Opus 4.6, Haiku 5.5. A possible `spec-v2` (lighter self-check) only as a separate round.
 
