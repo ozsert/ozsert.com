@@ -15,8 +15,8 @@
 
 ### projects.order
 > Slugs in homepage order. Not translated.
-- tr: ai-code-reviewer, skill-marketplace, executive-kpi-agent, ai-gateway, mailbox-qa, sam-ai, player-support-agent
-- en: ai-code-reviewer, skill-marketplace, executive-kpi-agent, ai-gateway, mailbox-qa, sam-ai, player-support-agent
+- tr: ai-software-factory, ai-code-reviewer, skill-marketplace, executive-kpi-agent, ai-gateway, mailbox-qa, sam-ai, player-support-agent
+- en: ai-software-factory, ai-code-reviewer, skill-marketplace, executive-kpi-agent, ai-gateway, mailbox-qa, sam-ai, player-support-agent
 
 ### projects.section_no
 - tr: 01
